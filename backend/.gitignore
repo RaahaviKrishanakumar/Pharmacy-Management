@@ -1,0 +1,45 @@
+# =========================
+# Backend - Dependencies
+# =========================
+backend/node_modules/
+
+# =========================
+# Backend - Environment files
+# =========================
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.production
+
+# Keep example env file
+!backend/.env.example
+
+# =========================
+# Backend - Logs
+# =========================
+backend/*.log
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/pnpm-debug.log*
+
+# =========================
+# Backend - Temporary / output files
+# =========================
+backend/out.json
+backend/tmp/
+backend/temp/
+backend/uploads/
+backend/dist/
+backend/build/
+
+# =========================
+# Backend - Test / debug / fix scripts
+# Remove these if you want to keep them
+# =========================
+backend/check_*.js
+backend/fix_*.js
+backend/inspect_*.js
+backend/test_*.js
+backend/verify_*.js
+backend/list_dbs.js
+backend/*.ps1
