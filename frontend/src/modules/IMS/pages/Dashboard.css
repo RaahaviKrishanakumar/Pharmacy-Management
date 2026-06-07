@@ -1,0 +1,20 @@
+.dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.dashboard-loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+}
+
+.dashboard-error {
+  color: #c0392b;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: var(--expired-bg);
+  border-radius: 8px;
+}

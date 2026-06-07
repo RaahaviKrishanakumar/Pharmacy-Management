@@ -1,0 +1,106 @@
+.table-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: 1.5rem;
+  overflow: hidden;
+}
+
+.table-title {
+  margin: 0 0 1rem 0;
+  color: var(--text-dark);
+  font-size: 1.35rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.medicine-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.medicine-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background: var(--primary-green);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.medicine-table th:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+.medicine-table th:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+.medicine-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e8f6f3;
+}
+
+.medicine-table tbody tr:hover:not(.row-expired):not(.row-expiring-soon) {
+  background: #f0faf8;
+}
+
+/* Expired row - red tint */
+.row-expired td {
+  background: var(--expired-bg) !important;
+  color: #721c24;
+}
+
+/* Expiring soon - yellow tint */
+.row-expiring-soon td {
+  background: var(--expiring-soon-bg) !important;
+  color: #856404;
+}
+
+.empty-cell {
+  text-align: center;
+  color: #7f8c8d;
+  padding: 2rem !important;
+}
+
+.edit-cell {
+  padding: 1rem !important;
+  background: var(--light-mint);
+  vertical-align: top;
+}
+
+.btn-table {
+  padding: 0.4rem 0.75rem;
+  margin-right: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-edit {
+  background: var(--accent-green);
+  color: var(--white);
+}
+
+.btn-edit:hover {
+  background: #3dbdb5;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: var(--white);
+}
+
+.btn-delete:hover:not(:disabled) {
+  background: #c0392b;
+}
+
+.btn-delete:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

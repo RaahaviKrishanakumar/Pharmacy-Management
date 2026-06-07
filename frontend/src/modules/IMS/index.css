@@ -1,0 +1,28 @@
+/* Global styles - Pharmacy theme base */
+:root {
+  --primary-green: #2E8B7D;
+  --light-mint: #E8F6F3;
+  --accent-green: #4ECDC4;
+  --white: #FFFFFF;
+  --text-dark: #2C3E50;
+  --expired-bg: #F8D7DA;
+  --expiring-soon-bg: #FFF3CD;
+  --shadow-soft: 0 2px 8px rgba(46, 139, 125, 0.12);
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--light-mint);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}

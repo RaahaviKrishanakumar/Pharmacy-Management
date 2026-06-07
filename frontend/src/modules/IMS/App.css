@@ -1,0 +1,111 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: var(--primary-green);
+  color: var(--white);
+  padding: 0.75rem 1.5rem;
+  box-shadow: var(--shadow-soft);
+
+  display: flex;
+  justify-content: center;   /* centers horizontally */
+  align-items: center;       /* centers vertically */
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ===== LAYOUT ===== */
+.layout {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #43cea2, #185a9d);
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  color: white;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Section */
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Section Title */
+.sidebar-section-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+  margin-bottom: 0.4rem;
+  padding-left: 0.5rem;
+}
+
+/* Links */
+.sidebar-link {
+  display: block;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+/* Hover Effect */
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(5px);
+}
+
+/* Active Link */
+.sidebar-link-active {
+  background: #ffffff;
+  color: #185a9d;
+  font-weight: 600;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Optional left highlight bar */
+.sidebar-link-active::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 8px;
+  height: 70%;
+  width: 4px;
+  border-radius: 4px;
+  background: #ffffff;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content {
+  flex: 1;
+  padding: 1.5rem;
+  overflow: auto;
+  background: #f4f7fb;
+}

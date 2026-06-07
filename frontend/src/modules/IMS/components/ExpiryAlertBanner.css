@@ -1,0 +1,79 @@
+.expiry-banner {
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.expiry-banner-safe {
+  background: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+}
+
+.expiry-banner-alert {
+  background: var(--white);
+  border: 1px solid #ffeaa7;
+  color: var(--text-dark);
+}
+
+.banner-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner-icon {
+  font-size: 1.25rem;
+}
+
+.banner-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge-expired {
+  background: var(--expired-bg);
+  color: #721c24;
+}
+
+.badge-high {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.badge-medium {
+  background: var(--expiring-soon-bg);
+  color: #856404;
+}
+
+.banner-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.detail-group {
+  flex: 1;
+  min-width: 180px;
+}
+
+.detail-group ul {
+  margin: 0.25rem 0 0 0;
+  padding-left: 1.25rem;
+}
+
+.detail-group li {
+  margin: 0.15rem 0;
+}
